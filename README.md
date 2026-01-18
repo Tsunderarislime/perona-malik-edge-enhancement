@@ -11,6 +11,9 @@ Run the command as follows:
 
 `python main.py <filename> <iterations> <time_step> <K> <g_func> --options`
 
+#### IMPORTANT NOTICE: 
+ The `opencv-python` library **currently does not work with Python 3.14**, use `venv` with an older version of Python (I tested with 3.11) to ensure that the script works.
+
 ### Parameters
 - `filename`: Path to the image file you want to run the algorithm on.
 - `iterations`: Number of iterations to run the algorithm for.
